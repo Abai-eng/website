@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Teplostil — тёплый фасад. Эстетично, экономично, надёжно</title>
+<meta name="description" content="Teplostil — фасадные термопанели. Экономия на отоплении, быстрая установка, гарантия. Бесплатный расчёт и выезд инженера." />
+<meta property="og:title" content="Teplostil — тёплый фасад" />
+<meta property="og:description" content="Фасадные термопанели: тепло, красиво, надёжно. Рассчитайте экономию и получите смету." />
+<meta property="og:image" content="https://picsum.photos/seed/teplostil/1200/630" />
+<link rel="icon" href="data:," />
+
+<style>
+  :root{
+    --accent:#c0392b; /* main brand color, change if needed */
+    --accent-dark:#992826;
+    --bg:#f6f7f9;
+    --card:#ffffff;
+    --maxw:1100px;
+    --radius:12px;
+    --muted:#666;
+  }
+  *{box-sizing:border-box}
+  body{font-family:Inter,system-ui,Arial,sans-serif;margin:0;background:var(--bg);color:#111}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:20px}
+  header{display:flex;justify-content:space-between;align-items:center;padding:10px 0}
+  .brand{font-weight:800;color:var(--accent);}
+  nav a{margin-left:18px;color:#222;text-decoration:none;font-size:15px}
+  /* HERO */
+  .hero{display:grid;grid-template-columns:1fr 360px;gap:22px;align-items:center;padding:26px;background:var(--card);border-radius:16px;box-shadow:0 8px 30px rgba(15,23,42,0.06)}
+  h1{margin:0;font-size:28px;line-height:1.05}
+  .lead{color:var(--muted);margin:12px 0 18px}
+  .btn{background:var(--accent);color:#fff;padding:12px 16px;border-radius:10px;border:0;cursor:pointer;text-decoration:none;display:inline-block}
+  .btn-ghost{background:transparent;border:1px solid #ddd;padding:10px 14px;border-radius:10px;color:#333;cursor:pointer}
+  .kpi-strip{display:flex;gap:10px;margin-top:18px}
+  .kpi{background:linear-gradient(180deg,#fff,#fbfbfb);padding:12px;border-radius:10px;flex:1;text-align:center;border:1px solid #f0f0f0}
+  .features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+  .feature{background:var(--card);padding:14px;border-radius:10px;border:1px solid #f0f0f0}
+  .card{background:var(--card);border-radius:12px;padding:16px;border:1px solid #eee}
+  /* grid sections */
+  section{margin-top:18px}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .case{display:flex;gap:12px;align-items:center}
+  .case img{width:170px;height:110px;object-fit:cover;border-radius:8px}
+  /* calculator */
+  .calc{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  input,textarea,select{width:100%;padding:10px;border-radius:8px;border:1px solid #ddd;font-size:14px}
+  label{font-size:13px;color:#333}
+  /* modal */
+  .modal-back{position:fixed;inset:0;background:rgba(0,0,0,0.45);display:none;align-items:center;justify-content:center;padding:18px;z-index:90}
+  .modal{background:var(--card);padding:18px;border-radius:12px;max-width:520px;width:100%}
+  /* whatsapp */
+  .whatsapp{position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;padding:12px 14px;border-radius:50px;z-index:100;box-shadow:0 12px 28px rgba(0,0,0,0.25);text-decoration:none;font-weight:600}
+  footer{margin-top:24px;padding:18px 0;color:var(--muted);font-size:14px;text-align:center}
+  /* responsive */
+  @media(max-width:980px){
+    .hero{grid-template-columns:1fr;padding:16px}
+    .grid-3,.grid-4{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+
+    <!-- HEADER -->
+    <header>
+      <div class="brand">Teplostil</div>
+      <nav>
+        <a href="#how">Как это</a>
+        <a href="#cases">Кейсы</a>
+        <a href="#calc">Расчёт</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div>
+        <!-- Choose hero variant copy for APES. Replace text as needed. -->
+        <h1 id="heroTitle">Тёплый фасад Teplostil — красиво, экономично, надёжно</h1>
+        <p class="lead" id="heroLead">Фасадные термопанели: утепление, финиш и дизайн в одном. Снижаем счета, ускоряем монтаж — гарантия 25 лет. Бесплатный выезд инженера и предварительная смета.</p>
+
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <button class="btn" onclick="openModal('lead')">Заказать выезд инженера</button>
+          <button class="btn-ghost" onclick="document.getElementById('calcScroll').scrollIntoView({behavior:'smooth'})">Посчитать экономию</button>
+          <a class="btn-ghost" href="#cases">Посмотреть кейсы</a>
+        </div>
+
+        <div class="kpi-strip" aria-hidden="true">
+          <div class="kpi"><div style="font-size:13px;color:var(--muted)">Проектов</div><strong>+120</strong></div>
+          <div class="kpi"><div style="font-size:13px;color:var(--muted)">Средняя окупаемость</div><strong>≈ 3 года</strong></div>
+          <div class="kpi"><div style="font-size:13px;color:var(--muted)">Гарантия</div><strong>25 лет</strong></div>
+        </div>
+
+        <div class="features" role="list">
+          <div class="feature"><strong>Тепло</strong><div style="font-size:13px;color:var(--muted)">Снижаем потери и плату за отопление</div></div>
+          <div class="feature"><strong>Дизайн</strong><div style="font-size:13px;color:var(--muted)">Фасадный декор под любой стиль</div></div>
+          <div class="feature"><strong>Скорость</strong><div style="font-size:13px;color:var(--muted)">Монтаж 7–21 день в зависимости от объёма</div></div>
+        </div>
+      </div>
+
+      <!-- QUICK LEAD CARD -->
+      <aside class="card" aria-labelledby="leadTitle">
+        <h3 id="leadTitle" style="margin-top:0">Быстрый расчёт и замер</h3>
+        <p style="margin:6px 0 10px;color:var(--muted)">Оставьте контакты — инженер перезвонит и назначит выезд.</p>
+        <form id="leadForm" onsubmit="sendLead(event)">
+          <div style="margin-bottom:8px">
+            <label>Имя<br><input id="l_name" required/></label>
+          </div>
+          <div style="margin-bottom:8px">
+            <label>Телефон<br><input id="l_phone" required/></label>
+          </div>
+          <div style="margin-bottom:8px">
+            <label>Адрес / Примечание<br><input id="l_note" /></label>
+          </div>
+          <div style="display:flex;gap:8px">
+            <button class="btn" type="submit">Отправить заявку</button>
+            <button class="btn-ghost" type="button" onclick="openModal('lead')">Подробнее</button>
+          </div>
+        </form>
+        <div style="margin-top:10px;font-size:13px;color:var(--muted)">Мы свяжемся в течение рабочего дня. Ваши данные не передаём третьим лицам.</div>
+      </aside>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how">
+      <h3>Как мы работаем — 4 шага</h3>
+      <div class="grid-4" style="margin-top:12px">
+        <div class="card"><strong>1. Заявка</strong><div style="font-size:13px;color:var(--muted)">Заполняете форму или звоните — назначаем выезд</div></div>
+        <div class="card"><strong>2. Замер и смета</strong><div style="font-size:13px;color:var(--muted)">Выезд инженера, точная смета и варианты комплектаций</div></div>
+        <div class="card"><strong>3. Производство и монтаж</strong><div style="font-size:13px;color:var(--muted)">Собираем элементы, ставим на объект — 7–21 день</div></div>
+        <div class="card"><strong>4. Гарантия и сервис</strong><div style="font-size:13px;color:var(--muted)">Гарантия до 25 лет, обслуживание по договору</div></div>
+      </div>
+    </section>
+
+    <!-- CASES -->
+    <section id="cases">
+      <h3>Кейсы</h3>
+
+      <article class="case card" style="margin-top:12px">
+        <img src="https://picsum.photos/seed/house1/600/400" alt="Проект 1">
+        <div>
+          <strong>Частный дом, Алматы</strong>
+          <div style="font-size:13px;color:var(--muted)">Площадь 120 м² — установка фасадных термопанелей. Ориентировочная экономия на отоплении ~30% (в год). Стоимость проекта: 10 800 000 ₸. Срок выполнения: 14 дней.</div>
+        </div>
+      </article>
+
+      <article class="case card" style="margin-top:12px">
+        <img src="https://picsum.photos/seed/house2/600/400" alt="Проект 2">
+        <div>
+          <strong>Коттедж, Нур-Султан</strong>
+          <div style="font-size:13px;color:var(--muted)">Площадь 220 м² — утепление и финиш. Окупаемость проекта ≈ 3.1 года (при текущих тарифах). Фото и техотчёт — по запросу.</div>
+        </div>
+      </article>
+    </section>
+
+    <!-- CALCULATOR -->
+    <section id="calc">
+      <h3 id="calcScroll">Быстрый расчёт: сколько стоит и когда окупится</h3>
+      <div class="card" style="margin-top:12px">
+        <p style="color:var(--muted)">Введите площадь фасада (м²) и средние расходы на отопление в месяц — мы покажем ориентировочный CAPEX и payback.</p>
+        <div class="calc" style="margin-top:8px">
+          <div>
+            <label>Площадь фасада (м²)<br><input id="area" type="number" min="1" placeholder="Например, 100" /></label>
+          </div>
+          <div>
+            <label>Текущие расходы на отопление (₸/мес)<br><input id="bill" type="number" min="0" placeholder="Например, 60 000" /></label>
+          </div>
+        </div>
+
+        <div style="margin-top:10px;display:flex;gap:10px;flex-wrap:wrap">
+          <button class="btn" onclick="calcPayback()">Посчитать ориентировочно</button>
+          <button class="btn-ghost" onclick="openModal('detail')">Заказать детальную смету</button>
+        </div>
+
+        <div id="calcResult" style="margin-top:12px;font-weight:600;color:var(--accent-dark)"></div>
+
+        <div style="margin-top:12px;font-size:13px;color:var(--muted)">
+          <strong>Примечание:</strong> это ориентировочный расчёт. Точная смета после выезда инженера.
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <h3>Частые вопросы</h3>
+      <div class="card" style="margin-top:10px">
+        <strong>Сколько по времени монтаж?</strong>
+        <div style="font-size:13px;color:var(--muted)">В среднем 7–21 день в зависимости от площади.</div>
+
+        <strong style="margin-top:8px">Какая гарантия?</strong>
+        <div style="font-size:13px;color:var(--muted)">Гарантия на панели и монтаж до 25 лет по договору.</div>
+
+        <strong style="margin-top:8px">Можно ли платно разделить проект на этапы?</strong>
+        <div style="font-size:13px;color:var(--muted)">Да — возможна поэтапная реализация и рассрочка/лизинг по договорённости.</div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section id="certs">
+      <h3>Сертификаты и документы</h3>
+      <div class="grid-3" style="margin-top:10px">
+        <div class="card"><strong>Сертификат качества</strong><div style="font-size:13px;color:var(--muted)">Скан доступен по запросу</div></div>
+        <div class="card"><strong>Протокол испытаний</strong><div style="font-size:13px;color:var(--muted)">Погодостойкость и пожаробезопасность</div></div>
+        <div class="card"><strong>Договор обслуживания</strong><div style="font-size:13px;color:var(--muted)">Условия SLA и сервис</div></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <footer id="contact">
+      <div class="card" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>
+          <strong>Контакты</strong><br>
+          Тел: <a href="tel:+77700000000">+7 770 000 0000</a><br>
+          Почта: <a href="mailto:info@teplostil.kz">info@teplostil.kz</a><br>
+          Адрес: Город, Улица, дом
+        </div>
+        <div style="text-align:right">
+          <div style="font-weight:700">Teplostil</div>
+          <div style="font-size:13px;color:var(--muted)">Производство и монтаж фасадных термопанелей</div>
+        </div>
+      </div>
+      <div style="margin-top:12px;color:var(--muted)">© <span id="year"></span> Teplostil — Все права защищены.</div>
+    </footer>
+  </div>
+
+  <!-- MODAL (lead / detailed request) -->
+  <div class="modal-back" id="modalBack" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal" role="document">
+      <h3 id="modalTitle">Запрос на выезд инженера / подробную смету</h3>
+      <form id="modalForm" onsubmit="sendModal(event)">
+        <div style="margin-bottom:8px"><label>Имя<br><input id="m_name" required/></label></div>
+        <div style="margin-bottom:8px"><label>Телефон<br><input id="m_phone" required/></label></div>
+        <div style="margin-bottom:8px"><label>Адрес объекта<br><input id="m_addr" /></label></div>
+        <div style="margin-bottom:8px"><label>Площадь (м²)<br><input id="m_area" type="number" /></label></div>
+        <div style="margin-bottom:8px"><label>Комментарий / вопросы<br><textarea id="m_note" rows="3"></textarea></label></div>
+        <div style="display:flex;gap:8px">
+          <button class="btn" type="submit">Отправить запрос</button>
+          <button class="btn-ghost" type="button" onclick="closeModal()">Отмена</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- WhatsApp shortcut -->
+  <a class="whatsapp" id="waLink" href="https://wa.me/77000000000" target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+/* =========================
+   CONFIG — измените под ТЕПЛОСТИЛ
+   ========================= */
+const FORM_ENDPOINT = "https://formspree.io/f/your-form-id"; // <- замените на ваш endpoint (Formspree/Netlify/Airtable вебхук)
+const WA_NUMBER = "77000000000"; // <- ваш номер без + и символов
+const pricePerM2 = 90000; // ориентировочная стоимость установки за 1 м² в ₸ — настройте
+const expectedSavingRate = 0.30; // ожидаемая средняя экономия в долях от отопительного счёта (30%)
+
+/* =========================
+   END CONFIG
+   ========================= */
+
+// set WhatsApp link
+document.getElementById('waLink').href = `https://wa.me/${WA_NUMBER}`;
+
+// modal functions
+function openModal(kind){
+  document.getElementById('modalBack').style.display = 'flex';
+  document.getElementById('modalBack').setAttribute('aria-hidden','false');
+  // kind can be used to change modal title or prefill fields
+}
+function closeModal(){
+  document.getElementById('modalBack').style.display = 'none';
+  document.getElementById('modalBack').setAttribute('aria-hidden','true');
+}
+document.getElementById('modalBack').addEventListener('click', e => {
+  if(e.target.id==='modalBack') closeModal();
+});
+
+// lead form (quick)
+async function sendLead(e){
+  e.preventDefault();
+  const name = document.getElementById('l_name').value.trim();
+  const phone = document.getElementById('l_phone').value.trim();
+  const note = document.getElementById('l_note').value.trim();
+  if(!name || !phone){ alert('Заполните имя и телефон'); return; }
+  const payload = {name,phone,note, source: location.href};
+
+  try{
+    await fetch(FORM_ENDPOINT, {
+      method: 'POST',
+      headers:{'Content-Type':'application/json'},
+      body: JSON.stringify(payload)
+    });
+    alert('Спасибо! Заявка принята. Ожидайте звонка инженера.');
+    e.target.reset();
+  }catch(err){
+    console.error(err);
+    alert('Ошибка отправки. Попробуйте позже или позвоните по телефону.');
+  }
+}
+
+// modal detailed form
+async function sendModal(e){
+  e.preventDefault();
+  const name = document.getElementById('m_name').value.trim();
+  const phone = document.getElementById('m_phone').value.trim();
+  const addr = document.getElementById('m_addr').value.trim();
+  const area = document.getElementById('m_area').value.trim();
+  const note = document.getElementById('m_note').value.trim();
+  if(!name || !phone){ alert('Заполните имя и телефон'); return; }
+
+  const payload = {name,phone,addr,area,note, source: location.href, type:'detailed_request'};
+  try{
+    await fetch(FORM_ENDPOINT, {
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body: JSON.stringify(payload)
+    });
+    alert('Спасибо! Мы получили запрос на выезд. С вами свяжутся.');
+    closeModal();
+    document.getElementById('modalForm').reset();
+  }catch(err){
+    console.error(err);
+    alert('Ошибка отправки. Попробуйте позже.');
+  }
+}
+
+// calculator: CAPEX and payback
+function calcPayback(){
+  const area = Number(document.getElementById('area').value) || 0;
+  const bill = Number(document.getElementById('bill')?.value) || 0;
+  if(area <= 0 || bill <= 0){
+    document.getElementById('calcResult').innerText = 'Введите корректные значения площади и счёта.';
+    return;
+  }
+  const capex = Math.round(area * pricePerM2);
+  const annualSaving = Math.round(bill * 12 * expectedSavingRate);
+  const years = annualSaving > 0 ? (capex / annualSaving) : Infinity;
+  const months = Math.round(years * 12);
+  const result = `Ориентировочная стоимость: ${formatNum(capex)} ₸. Годовая экономия ≈ ${formatNum(annualSaving)} ₸/год. Ориентировочный срок окупаемости ≈ ${months} мес (≈ ${years.toFixed(2)} года).`;
+  document.getElementById('calcResult').innerText = result;
+}
+
+// util
+function formatNum(n){ return n.toLocaleString('ru-RU'); }
+
+// set year
+document.getElementById('year').textContent = new Date().getFullYear();
+
+</script>
+</body>
+</html>
